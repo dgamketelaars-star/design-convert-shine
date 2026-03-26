@@ -27,12 +27,6 @@ const Navbar = () => {
               {link.label}
             </a>
           ))}
-          <a
-            href="#contact"
-            className="text-sm font-medium bg-primary text-primary-foreground px-5 py-2 rounded-lg hover:opacity-90 transition-opacity"
-          >
-            Start a project
-          </a>
         </div>
         <button
           className="md:hidden text-foreground"
@@ -61,13 +55,6 @@ const Navbar = () => {
                   {link.label}
                 </a>
               ))}
-              <a
-                href="#contact"
-                onClick={() => setOpen(false)}
-                className="text-sm font-medium bg-primary text-primary-foreground px-5 py-2.5 rounded-lg text-center hover:opacity-90 transition-opacity"
-              >
-                Start a project
-              </a>
             </div>
           </motion.div>
         )}
