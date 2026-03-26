@@ -2,8 +2,8 @@ import { motion } from "framer-motion";
 
 const HeroSection = () => {
   return (
-    <section className="pt-6">
-      <div className="max-w-6xl mx-auto px-6 py-12 md:py-16">
+    <section className="pt-16 md:pt-20 pb-8">
+  <div className="max-w-6xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
