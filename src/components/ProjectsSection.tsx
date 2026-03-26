@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
-import bakeryImg from "@/assets/project-bakery.jpg";
-import yogaImg from "@/assets/project-yoga.jpg";
-import travelImg from "@/assets/project-travel.jpg";
-import photographyImg from "@/assets/project-photography.jpg";
-import realestateImg from "@/assets/project-realestate.jpg";
-import rentalImg from "@/assets/project-rental.jpg";
-import agencyImg from "@/assets/project-agency.jpg";
+import bakeryImg from "@/assets/project-bakery.png";
+import yogaImg from "@/assets/project-yoga.png";
+import travelImg from "@/assets/project-travel.png";
+import photographyImg from "@/assets/project-photography.png";
+import realestateImg from "@/assets/project-realestate.png";
+import rentalImg from "@/assets/project-rental.png";
+import agencyImg from "@/assets/project-agency.png";
 
 const projects = [
   {
