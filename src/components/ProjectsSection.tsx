@@ -87,7 +87,7 @@ const ProjectCard = ({ project, index }: { project: typeof projects[0]; index: n
 
 const ProjectsSection = () => {
   return (
-    <section id="projects" className="py-24 md:py-32">
+    <section id="projects" className="pt-8 md:pt-10 pb-16 md:pb-20">
       <div className="max-w-6xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
