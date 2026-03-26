@@ -49,7 +49,7 @@ const projects = [
   {
     title: "Digital Agency",
     description: "A bold, modern landing page built to make a strong first impression and drive action.",
-    link: "https://digitaldemo.netlify.app/",
+    link: "https://digital1demo.netlify.app/",
     image: agencyImg,
   },
 ];
