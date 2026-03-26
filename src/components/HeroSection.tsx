@@ -2,8 +2,8 @@ import { motion } from "framer-motion";
 
 const HeroSection = () => {
   return (
-    <section className="pt-16 md:pt-20 pb-8">
-  <div className="max-w-6xl mx-auto px-6">
+    <section className="pt-12 md:pt-16 pb-4 md:pb-6">
+      <div className="max-w-6xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -18,7 +18,7 @@ const HeroSection = () => {
             Focused on clarity, usability, and real results.
           </p>
 
-          <p className="text-base text-muted-foreground font-body max-w-md mb-10 leading-relaxed">
+          <p className="text-base text-muted-foreground font-body max-w-md mb-8 leading-relaxed">
             Each project is designed to help visitors understand, trust, and take action.
           </p>
 
